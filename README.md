@@ -1,6 +1,6 @@
 # DermaVTO
 
-Live studio at https://aariv.me/dermavto/
+Live studio at https://aariv.xyz/dermavto/
 Source code at https://github.com/draarivpatel-ui/dermavto
 
 DermaVTO reads the colour of a skin sample, places it on the Individual Typology Angle scale, ranks 24 reference shades by CIEDE2000, and previews foundation and lip colour beside the raw sample. It also builds the exact request bodies for Perfect Corp's YouCam skin analysis and makeup try on endpoints, reads their responses back into a routine, and can run both live with your own API key.
