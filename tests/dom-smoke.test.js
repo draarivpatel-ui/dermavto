@@ -54,8 +54,8 @@ describe('index.html structure', () => {
   });
 
   it('points og:url and og:image at the public site', () => {
-    assert.match(html, /og:url" content="https:\/\/aariv\.me\/dermavto\/"/);
-    assert.match(html, /og:image" content="https:\/\/aariv\.me\/dermavto\/og\.png"/);
+    assert.match(html, /og:url" content="https:\/\/aariv\.xyz\/dermavto\/"/);
+    assert.match(html, /og:image" content="https:\/\/aariv\.xyz\/dermavto\/og\.png"/);
     assert.ok(fs.existsSync(path.join(ROOT, 'og.png')), 'og.png must exist next to index.html');
   });
 
